@@ -1,0 +1,28 @@
+<html>
+<head>
+<style>
+.one{ font-style:italic; font-color: blue; font-size:20px; font-family:"Times New Roman"; 
+            text-align:center; color:hsl(215,47%,76%,0.7);}
+#two{ font-style:normal;  font-size:30px;font-color:blue;  border-style:dotted; border-color:green; 
+               margin:40px; padding:20px; color:rgb(0, 212, 98,0.6); 
+                      text-align:center;}   
+.glow{font-size:40px;  color: #ffff;    text-shadow: 0 0 5px  #f05, 0 0 20px  #f0f, 0 0 40px #485;
+         }  
+
+.glow-rainbow{font-size:290%;  font-weight:blod;  color:#fff; text-align:center;
+            text-shadow: 0 0 10px red,    0 0 20px orange,     0 0 30px yellow,    0 0 40px lime,  0 0 50px cyan,  
+                 0 0 60px blue,     0 0 70px violet;
+          }
+</style>
+</head>
+<body>
+
+<h1 class="one"> applying font properties to design the text in css</h1>
+
+<h2 id="two"> to implement font properties we need to learn some properties in css </h2>
+
+<h1 class="glow"> applying glowing text using css properties </h1>
+
+<h2 class="glow-rainbow"> rain blow colours using text shadow</h2>
+</body>
+</html>
